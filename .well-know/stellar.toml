@@ -6,7 +6,7 @@ NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
 ORG_NAME="USD TOKEN"
 ORG_URL="https://usdxlm.pages.dev/"
 ORG_DESCRIPTION="USD TOKEN is a digital asset issued on the Stellar blockchain. Built for the global digital economy, with access to the Stellar ecosystem."
-ORG_LOGO="https://usdxlm.pages.dev/assets/usd-token-logo.png"
+ORG_LOGO="https://usdxlm.pages.dev/assets/logo.png"
 
 [[CURRENCIES]]
 code="USDXLM"
