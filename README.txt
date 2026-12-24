@@ -1,23 +1,23 @@
-NBC TOKEN — CLOUDFLARE PAGES PACKAGE
+USD TOKEN — CLOUDFLARE PAGES PACKAGE
 
 Files:
 - index.html, styles.css, script.js: responsive token website
-- assets/nbc-logo.png: square token logo for website and metadata
-- assets/nbc-hero.png: hero artwork
+- assets/logo.png: square token logo for website and metadata
+- assets/logo.png: hero artwork
 - stellar.toml: Stellar asset metadata
 - _headers: serves the TOML with a plain-text content type
 
 Deploy:
 1. Upload the contents of this ZIP to a Cloudflare Pages project named xlmnbc.
-2. The site should be available at https://xlmnbc.pages.dev/.
+2. The site should be available at https://usdxlm.pages.dev/.
 3. Copy stellar.toml to the .well-known/ directory so it is served at:
-   https://xlmnbc.pages.dev/.well-known/stellar.toml
+   https://usdxlm.pages.dev/.well-known/stellar.toml
    (If using direct-upload, create the .well-known folder and place stellar.toml inside it.)
 4. Verify the logo URL and TOML URL after deployment.
 
 Important:
 - The Trade buttons open https://stellarterm.com, as requested. They do not preselect
-  an NBC market pair because no verified NBC trading-pair URL was supplied.
+  an USD market pair because no verified USD trading-pair URL was supplied.
 - The website cannot guarantee perpetual hosting; Cloudflare account, service, and
   domain availability are subject to Cloudflare's terms and continued operation.
 - Token holders control assets in their own Stellar accounts, subject to network rules
