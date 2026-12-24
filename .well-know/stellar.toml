@@ -1,1 +1,17 @@
 
+VERSION="2.0.0"
+NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
+
+[DOCUMENTATION]
+ORG_NAME="USD TOKEN"
+ORG_URL="https://usdxlm.pages.dev/"
+ORG_DESCRIPTION="USD TOKEN is a digital asset issued on the Stellar blockchain. Built for the global digital economy, with access to the Stellar ecosystem."
+ORG_LOGO="https://usdxlm.pages.dev/assets/usd-token-logo.png"
+
+[[CURRENCIES]]
+code="USDXLM"
+issuer="GDHIR5OHKSZCHZU45GTDNWRZ7XUYZCPSUGXVWNZUEAJWRWRQ3BCNDXLM"
+name="USD TOKEN"
+desc="USD TOKEN is a digital asset on the Stellar blockchain, designed for the evolving digital economy. Explore the project and access its trading page through StellarTerm."
+image="https://usdxlm.pages.dev/assets/usd-token-logo.png"
+display_decimals=7
