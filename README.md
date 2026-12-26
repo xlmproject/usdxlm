@@ -1,29 +1,22 @@
-# USD TOKEN — Cloudflare Pages package
+# USD TOKEN — Cloudflare Pages
 
-## Included
-- `index.html` — responsive landing page
-- `styles.css` — black/red animated visual theme
-- `script.js` — mobile navigation and issuer copy button
-- `assets/usd-token-logo.png` — token logo
-- `assets/usd-token-hero.png` — hero artwork
-- `.well-known/stellar.toml` — Stellar asset metadata
+Website: https://usdxlm.pages.dev/
 
-## Deploy to Cloudflare Pages
+Included: responsive black/red design, animated dollar coin, live public crypto ticker (BTC/ETH/XLM/SOL/XRP; refreshes every 60 seconds), world clocks (New York, London, UTC, Tokyo, Dubai), Stellar information, issuer copy button, StellarTerm links and Stellar TOML.
+
+## Token details
+Name: USD TOKEN
+Proposed asset code: USDXLM
+Network: Stellar Mainnet
+Issuer: GDHIR5OHKSZCHZU45GTDNWRZ7XUYZCPSUGXVWNZUEAJWRWRQ3BCNDXLM
+Trade: https://stellarterm.com/exchange
+
+## Deploy
 1. Extract this ZIP.
-2. In Cloudflare Dashboard, open **Workers & Pages → Create → Pages → Upload assets** (or deploy using your preferred Git integration).
-3. Upload the contents of this folder as the Pages project.
-4. Attach the custom domain `usdxlm.pages.dev` if it is not already assigned.
-5. After deployment, check:
-   - `https://usdxlm.pages.dev/`
-   - `https://usdxlm.pages.dev/.well-known/stellar.toml`
-   - `https://usdxlm.pages.dev/assets/usd-token-logo.png`
+2. Open Cloudflare Dashboard → Workers & Pages → your Pages project.
+3. Upload the contents of this folder, including `.well-known`.
+4. Deploy.
 
-## Important Stellar setup notes
-- Issuer supplied: `GDHIR5OHKSZCHZU45GTDNWRZ7XUYZCPSUGXVWNZUEAJWRWRQ3BCNDXLM`
-- The prompt did not provide the actual Stellar asset code. This package uses `USDXLM` as a suggested code in the website and TOML. Change both occurrences if the on-chain asset code is different.
-- The Trade buttons link to the generic `https://stellarterm.com/exchange` page as requested. This is not a preselected USD TOKEN trading pair.
-- Do not publish the TOML with placeholder endpoints or blank signing key as if they were operational services. Remove `WEB_AUTH_ENDPOINT`, `TRANSFER_SERVER`, and `SIGNING_KEY` unless you implement those services.
-- Verify the issuer and asset code on a Stellar explorer before publishing or inviting users to trade.
+TOML: https://usdxlm.pages.dev/.well-known/stellar.toml
 
-## Ownership and availability
-A token holder controls the tokens held by their wallet, subject to the Stellar network and applicable issuer authorization/asset settings. A website cannot guarantee absolute ownership, prevent issuer-level controls where configured, or guarantee perpetual uptime. Cloudflare Pages hosting remains subject to Cloudflare account status, service terms, and platform availability. Keep backups and maintain the Cloudflare account.
+IMPORTANT: USDXLM is a proposed asset code. Confirm it matches the actual Stellar asset code before publishing. Live market prices are general crypto prices, not a USD TOKEN price feed. The token name alone does not establish USD backing, a peg, or redemption rights.
